@@ -1,4 +1,4 @@
-<a href="https://youtu.be/2kDdwyDVW64"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/hero.svg"><img src="assets/hero.svg" width="100%" alt="ANVIN P SHIBU — SI engineer · ML · AI"/></picture></a>
+<a href="https://youtu.be/2kDdwyDVW64"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/hero.svg"><img src="assets/hero.svg" width="100%" alt="ANVIN P SHIBU — AI systems engineer · defence · space"/></picture></a>
 
 <p align="center">
   <a href="https://youtu.be/2kDdwyDVW64"><img src="https://img.shields.io/badge/▶_WATCH_THE_FILM-YouTube-FF4D12?style=for-the-badge&labelColor=0A0A0B&logo=youtube&logoColor=FF4D12" alt="Watch the film on YouTube"/></a>
@@ -10,7 +10,7 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/plate-01.svg"><img src="assets/plate-01.svg" width="100%" alt="01 · About"/></picture>
 
-I'm an ML / AI engineer from Kerala (B.E. Computer Science, 2026) who builds and ships end-to-end AI systems: **computer vision**, **edge and on-device inference**, **RAG and agentic LLM systems**, and **AI security tooling**.
+I'm an **AI systems engineer** from Kerala (B.E. Computer Science, 2026) who designs and ships end-to-end AI systems for **defence and space**: **perception and computer vision**, **edge inference on constrained hardware**, **secure, offline-first AI**, and **agentic LLM systems**.
 
 As technical co-founder of **Araskova Labs**, I run a production anomaly-detection pipeline for factory QC and a Rust-based local LLM inference engine. I work across the whole loop: data and labelling pipelines, training and evaluation, quantisation, and deployment with Docker, FastAPI and MLflow.
 

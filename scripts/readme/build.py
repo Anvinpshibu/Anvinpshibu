@@ -145,7 +145,7 @@ def hero():
                 f'<animate attributeName="width" values="0;0;{x_to - x_from};{x_to - x_from};0" keyTimes="{kt(0, ta, tb, 15.4, T, T=T)}" '
                 f'dur="{T}s" repeatCount="indefinite"/></rect></clipPath><g clip-path="url(#{cid})">{el}</g>')
 
-    sub = "SI ENGINEER   ·   ML   ·   AI"
+    sub = "AI SYSTEMS ENGINEER   ·   DEFENCE   ·   SPACE"
     sw = MONO_M.width(sub, 21, 0.32)
     body.append(typed(MONO_M.text(sub, W / 2, hy + 52, 21, SIGNAL, track=0.32, anchor="middle"),
                       hy + 52, 24, t1 + .3, t1 + 1.4, W / 2 - sw / 2, W / 2 + sw / 2))
@@ -155,7 +155,7 @@ def hero():
                       hy + 88, 18, t1 + 1.2, t1 + 2.4, W / 2 - cw / 2, W / 2 + cw / 2))
     body.append(MONO.text("TECHNICAL CO-FOUNDER & CEO  ·  ARASKOVA LABS", 40, H - 30, 11, GRAPHITE, track=0.16))
     body.append(SERIF.text("reel one.", W - 40, H - 26, 28, ASH, anchor="end"))
-    return svg(W, H, "".join(body), "Anvin P Shibu — SI engineer · ML · AI")
+    return svg(W, H, "".join(body), "Anvin P Shibu — AI systems engineer · defence · space")
 
 
 # ── PLATES: the film's chapters, as section headers ──────────────────────────────────────────
